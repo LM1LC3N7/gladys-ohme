@@ -8,6 +8,8 @@ Europe) in Gladys, through the Ohme cloud, with the account of the Ohme app.
 > and the Home Assistant integration. Ohme may change it without notice. Not
 > affiliated with Ohme.
 
+Ohme and its logo are trademarks of Ohme Operations UK Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ohme Operations UK Limited.
+
 ## What you get
 
 One device per account (the first charger of the account) with:

@@ -52,6 +52,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): official logo (white webp, 104x32) from the header of https://ohme-ev.com/ (www.ohme-ev.com answers 403 to curl, so read on the apex host which serves the page normally); website terms https://ohme-ev.com/website-terms-of-use/ only forbid using their marks on their own website; Ohme Operations UK Limited read in the footer.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-ohme:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

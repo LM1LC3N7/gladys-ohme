@@ -9,6 +9,8 @@ Ohme.
 > bibliothèque ohmepy et l'intégration Home Assistant. Ohme peut la changer
 > sans prévenir. Sans lien avec Ohme.
 
+Ohme et son logo sont des marques d'Ohme Operations UK Limited. Cette intégration est non officielle, sans lien avec Ohme Operations UK Limited ni approuvée par Ohme Operations UK Limited.
+
 ## Ce que vous obtenez
 
 Un appareil par compte (la première borne du compte) avec :

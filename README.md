@@ -10,6 +10,8 @@ Not affiliated with Ohme.**
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).
 
+Ohme and its logo are trademarks of Ohme Operations UK Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ohme Operations UK Limited.
+
 ## How it works
 
 ```

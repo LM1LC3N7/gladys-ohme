@@ -63,3 +63,7 @@ minute while charging and every 5 minutes otherwise; the mode and the target
 are refused unless the configuration allows them; the target is a choice of
 10 % to 100 % by 5 %; the planned end of charge is the end of the last
 planned slot.
+
+## Trademarks
+
+Ohme and its logo are trademarks of Ohme Operations UK Limited. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ohme Operations UK Limited.
